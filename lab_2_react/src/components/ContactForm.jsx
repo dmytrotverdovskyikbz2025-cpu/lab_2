@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
-// Замініть YOUR_FORM_ID на код своєї форми з formspree.io
-const FORM_URL = 'https://formspree.io/f/YOUR_FORM_ID'
+// Formspree пересилає заповнену форму на пошту
+const FORM_URL = 'https://formspree.io/f/mqpbebev'
 const MODAL_DELAY = 60_000
 const MODAL_KEY = 'contactShown'
 
