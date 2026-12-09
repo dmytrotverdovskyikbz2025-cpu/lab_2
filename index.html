@@ -13,6 +13,7 @@
         letter-spacing: -0.02em;
       }
     </style>
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="page-header">
@@ -27,8 +28,10 @@
           <li><a href="#projects">Проєкти</a></li>
           <li><a href="#education">Освіта</a></li>
           <li><a href="#skills">Навички</a></li>
+          <li><a href="#reviews">Відгуки</a></li>
         </ul>
       </nav>
+      <button type="button" id="theme-toggle">Нічна тема</button>
     </header>
 
     <main class="layout">
@@ -41,6 +44,7 @@
             <li><a href="https://github.com/dmytrotverdovskyikbz2025-cpu" target="_blank" rel="noopener">GitHub</a></li>
           </ul>
         </address>
+        <button type="button" id="open-contact">Написати мені</button>
 
         <section id="skills">
           <h2>Навички</h2>
@@ -93,11 +97,39 @@
           <h3>Національний університет «Львівська політехніка»</h3>
           <p>Кібербезпека, група КБ-21з, заочна форма навчання</p>
         </section>
+
+        <section id="reviews">
+          <h2>Відгуки роботодавців</h2>
+          <p class="note">Вигадані коментарі з JSONPlaceholder</p>
+          <p id="reviews-status" role="status">Завантаження…</p>
+          <ol id="reviews-list"></ol>
+        </section>
       </div>
     </main>
 
     <footer>
       <p>Дмитро Твердовський, 2026</p>
+      <h2>Дані браузера з localStorage</h2>
+      <dl id="system-info"></dl>
     </footer>
+
+    <dialog id="contact-dialog" aria-labelledby="contact-title">
+      <h2 id="contact-title">Зворотний зв'язок</h2>
+      <!-- Замініть YOUR_FORM_ID на код своєї форми з formspree.io -->
+      <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Ім'я</label>
+        <input id="name" name="name" autocomplete="name" maxlength="100" required />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required />
+        <label for="phone">Номер телефону</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required />
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="message" rows="4" maxlength="2000" required></textarea>
+        <div class="actions">
+          <button type="submit">Надіслати</button>
+          <button type="button" id="close-contact">Закрити</button>
+        </div>
+      </form>
+    </dialog>
   </body>
 </html>

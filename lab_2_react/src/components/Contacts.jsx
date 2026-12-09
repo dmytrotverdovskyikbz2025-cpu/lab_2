@@ -1,7 +1,7 @@
 import Section from './Section'
 
 const linkClass =
-  'text-indigo-700 underline underline-offset-4 hover:text-indigo-500'
+  'text-indigo-700 underline underline-offset-4 hover:text-indigo-500 dark:text-indigo-300'
 
 function Contacts() {
   return (

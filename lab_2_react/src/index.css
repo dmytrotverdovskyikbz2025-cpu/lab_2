@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* Темну тему вмикає клас dark на обгортці застосунку, а не налаштування ОС */
+@custom-variant dark (&:where(.dark, .dark *));

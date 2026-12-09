@@ -10,7 +10,7 @@ const skills = [
 function Skills() {
   return (
     <Section title="Навички">
-      <ul className="divide-y divide-slate-300">
+      <ul className="divide-y divide-slate-300 dark:divide-slate-700">
         {skills.map((skill) => (
           <li key={skill} className="py-2">
             {skill}
