@@ -22,7 +22,7 @@ const projects = [
 function Experience() {
   return (
     <Section title="Навчальні проєкти">
-      <div>
+      <div className="space-y-4">
         {projects.map((project) => (
           <ProjectCard key={project.title} {...project} />
         ))}

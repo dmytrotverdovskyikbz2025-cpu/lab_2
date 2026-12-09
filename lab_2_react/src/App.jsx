@@ -8,15 +8,15 @@ import Skills from './components/Skills'
 
 function App() {
   return (
-    <div>
+    <div className="min-h-screen bg-stone-100 text-slate-900">
       <Header />
-      <main>
-        <div>
+      <main className="mx-auto grid max-w-[67rem] gap-10 px-6 py-10 md:grid-cols-[1fr_16rem]">
+        <div className="min-w-0 space-y-10">
           <About />
           <Experience />
           <Education />
         </div>
-        <aside>
+        <aside className="space-y-8">
           <Contacts />
           <Skills />
         </aside>

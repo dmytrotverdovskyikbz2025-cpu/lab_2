@@ -6,12 +6,20 @@
     <meta name="description" content="Резюме Дмитра Твердовського, студента групи КБ-21з" />
     <title>Дмитро Твердовський — резюме</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Внутрішній спосіб: правило потрібне лише цій сторінці -->
+    <style>
+      .page-header h1 {
+        letter-spacing: -0.02em;
+      }
+    </style>
   </head>
   <body>
-    <header>
+    <header class="page-header">
       <div>
         <h1>Дмитро Твердовський</h1>
-        <p>Студент групи КБ-21з, кібербезпека</p>
+        <!-- Вбудований спосіб: стиль одного елемента -->
+        <p style="font-size: 1.25rem">Студент групи КБ-21з, кібербезпека</p>
       </div>
       <nav aria-label="Розділи резюме">
         <ul>
@@ -23,7 +31,7 @@
       </nav>
     </header>
 
-    <main>
+    <main class="layout">
       <aside aria-labelledby="contacts-title">
         <h2 id="contacts-title">Контакти</h2>
         <address>
@@ -45,7 +53,7 @@
         </section>
       </aside>
 
-      <div>
+      <div class="content">
         <section id="about">
           <h2>Про мене</h2>
           <p>

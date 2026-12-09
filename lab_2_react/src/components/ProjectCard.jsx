@@ -1,10 +1,10 @@
 function ProjectCard({ title, description }) {
   return (
-    <article>
-      <h3>
+    <article className="rounded-xl border border-slate-300 bg-white p-5 shadow-sm transition-shadow hover:shadow-lg">
+      <h3 className="font-semibold text-indigo-800">
         {title}
       </h3>
-      <p>{description}</p>
+      <p className="mt-2 leading-relaxed">{description}</p>
     </article>
   )
 }

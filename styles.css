@@ -1,0 +1,158 @@
+/* ---------- Змінні та базові правила ---------- */
+:root {
+  --background: #f3f6f3;
+  --surface: #ffffff;
+  --text: #18231d;
+  --muted: #55645b;
+  --border: #cfd9d2;
+  --accent: #0b6e4f;
+  --on-accent: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.6 "Segoe UI", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 1.35rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+address {
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Селектор атрибута: посилання, які відкриваються в новій вкладці */
+a[target="_blank"]::after {
+  content: " ↗";
+}
+
+/* Псевдокласи */
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Шапка ---------- */
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 56px max(24px, calc((100% - 1080px) / 2)) 40px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.page-header ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.page-header a {
+  color: inherit;
+}
+
+/* ---------- Макет ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 48px;
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.content {
+  display: grid;
+  gap: 40px;
+  min-width: 0;
+}
+
+#skills {
+  margin-top: 32px;
+}
+
+#skills li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+#skills li:last-child {
+  border-bottom: 0;
+}
+
+article {
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+article + article {
+  margin-top: 12px;
+}
+
+footer {
+  padding: 24px max(24px, calc((100% - 1080px) / 2));
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* ---------- Вузький екран: одна колонка ---------- */
+@media (max-width: 760px) {
+  .page-header {
+    flex-direction: column;
+    align-items: start;
+    padding-top: 36px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .content {
+    order: -1;
+  }
+}
